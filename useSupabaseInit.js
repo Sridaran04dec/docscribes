@@ -9,7 +9,7 @@ function useSupabaseInit(onUserLoaded) {
       try {
         // Check if Supabase client is available
         const supabase = await import('./supabase').then(m => m.supabaseClient);
-        
+
         if (supabase) {
           // Get current session
           try {
