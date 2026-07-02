@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DocScribe - Production-ready AI OCR PDF Generator. Convert images to editable PDFs with advanced text extraction technology." />
+    <meta name="keywords" content="OCR, PDF, Document, Text Extraction, Image to PDF" />
+    <meta name="author" content="DocScribe" />
+    <meta name="theme-color" content="#6366f1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    
+    <!-- Preconnect to Supabase -->
+    <link rel="preconnect" href="https://supabase.co" />
+    
+    <!-- Fonts Preload -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" as="style" />
+    
+    <title>DocScribe - AI OCR PDF Generator</title>
+    <script type="module" crossorigin src="/assets/index-CVwAw2p-.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/mui-vUhC9WLV.js">
+    <link rel="modulepreload" crossorigin href="/assets/utils-DFTQHQMv.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BksNKHa1.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {
+            // Silent fail if service worker not available
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
